@@ -9,13 +9,13 @@ A storage adapter for [Payload CMS](https://payloadcms.com/) that enables upload
 
 ```bash
 # pnpm
-pnpm add @payloadcms/storage-cloudflare-images @payloadcms/plugin-cloud-storage
+pnpm add payload-cloudflare-images-storage-adapter @payloadcms/plugin-cloud-storage
 
 # npm
-npm install @payloadcms/storage-cloudflare-images @payloadcms/plugin-cloud-storage
+npm install payload-cloudflare-images-storage-adapter @payloadcms/plugin-cloud-storage
 
 # yarn
-yarn add @payloadcms/storage-cloudflare-images @payloadcms/plugin-cloud-storage
+yarn add payload-cloudflare-images-storage-adapter @payloadcms/plugin-cloud-storage
 ```
 
 ## Prerequisites
@@ -35,7 +35,7 @@ In your `payload.config.ts`, import the `cloudStoragePlugin` and the `cloudflare
 // payload.config.ts
 import { buildConfig } from 'payload/config';
 import { cloudStoragePlugin } from '@payloadcms/plugin-cloud-storage';
-import { cloudflareImagesAdapter } from '@payloadcms/storage-cloudflare-images'; // Assuming it's installed
+import { cloudflareImagesAdapter } from 'payload-cloudflare-images-storage-adapter';
 import { Media } from './collections/Media'; // Your media collection slug
 
 // Ensure environment variables are set and valid

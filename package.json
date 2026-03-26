@@ -1,6 +1,6 @@
 {
   "name": "payload-cloudflare-images-storage-adapter",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "A Payload CMS storage adapter for Cloudflare Images",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
